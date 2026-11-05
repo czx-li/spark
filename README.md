@@ -1,5 +1,7 @@
-# ✨Can Reasoning Path still be Effective as Input? Bridging Post-Reasoning to Chain-of-Thought Compression✨
+# ✨Spark: Path-Aware Experiential Self-Evolution for VLMs Spatiotemporal Reasoning✨
 
-This repository contains code for *Can Reasoning Path still be Effective as Input? Bridging Post-Reasoning to Chain-of-Thought Compression* (ACL 2026) by Chengzhengxu Li, Xiaoming Liu*, Zhaohan Zhang, Shengchao Liu, Guoxin Ma, Yu Lan, Cong Wang, Chao Shen. 
+This repository contains code for *Spark: Path-Aware Experiential Self-Evolution for VLMs Spatiotemporal Reasoning* (NeurIPS 2026) by Chengzhengxu Li, Xiaoming Liu, Zhaohan Zhang, Yu Lan, Zicheng Zhao, Bingxiang Wang, Cong Wang, Chao Shen. 
 
->TL;DR: In this codebase, we provide UCoT, an efficient post-reasoning framework for Chain-of-Thought (CoT) compression. UCoT shifts the reasoning burden to the input stage by using a lightweight compressor to generate contextual soft tokens, significantly reducing inference latency. Experimental results on mathematical benchmarks show that UCoT outperforms SOTA compression methods in both efficiency and accuracy. In subsequent analysis, we also verify UCoT’s strong universality, robustness, and generalization ability across various LLMs and tasks. Read our paper for more details.
+>TL;DR: We introduce SPARK, a spatiotemporal reasoning paradigm that enhances VLMs reasoning via autonomous experiential knowledge and fine-grained visual information reward.
+>
+![Uploading image.png…]()
