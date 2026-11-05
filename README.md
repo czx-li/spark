@@ -4,4 +4,4 @@ This repository contains code for *Spark: Path-Aware Experiential Self-Evolution
 
 >TL;DR: We introduce SPARK, a spatiotemporal reasoning paradigm that enhances VLMs reasoning via autonomous experiential knowledge and fine-grained visual information reward.
 >
-![Uploading image.png…]()
+![Teaser](figure.png)
